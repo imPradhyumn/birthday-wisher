@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Music2, Pause, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import "./fireworks.css"
+import "./fireworks.css";
 
 function Reveal({ children, delay = 0, className = "" }) {
   return (
@@ -25,6 +25,8 @@ function Countdown() {
   const [remaining, setRemaining] = useState(() =>
     Math.max(0, unlockDate.getTime() - Date.now()),
   );
+
+  const [password, setPassword] = useState("");
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -75,6 +77,15 @@ function Countdown() {
         <span className="countdown-foot">
           Bas us din early morning exam na ho aapka 😭
         </span>
+        <input
+          type="password"
+          placeholder="Enter password to enter: "
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+        />
+        <Link to={"/gallery"}>
+          <button disabled={password !== "vaticancameos"}>Next</button>
+        </Link>
       </motion.div>
     </main>
   );
@@ -140,7 +151,7 @@ export default function App() {
 
       <section className="hero section-wrap" id="top">
         <div class="before"></div>
-    <div class="after"></div>
+        <div class="after"></div>
         <div className="hero-copy">
           <Reveal delay={0.1}>
             <h1>
