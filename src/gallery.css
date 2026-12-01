@@ -1,0 +1,75 @@
+#play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin: 1.75rem auto;
+  padding: 0.9rem 1.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f3a5b6, #dc7897);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  box-shadow: 0 8px 22px rgba(220, 120, 151, 0.3);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+#play-btn:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.08);
+  box-shadow: 0 12px 26px rgba(220, 120, 151, 0.4);
+}
+
+#play-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+#play-btn:focus-visible {
+  outline: 3px solid #d86f91;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #play-btn {
+    transition: none;
+  }
+}
+
+.song-moments-grid {
+  margin-bottom: 4rem;
+}
+
+.photo-frame.song-moment-frame {
+  width: 100%;
+}
+
+.song-moment-caption {
+  margin-top: 0.8rem;
+  color: #d69da0;
+  font: italic 1.15rem "Playfair Display", serif;
+}
+
+.lyric-photo {
+  animation: fade-in 600ms ease both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lyric-photo {
+    animation: none;
+  }
+}

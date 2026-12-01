@@ -1,5 +1,4 @@
-
-import React from 'react'
+import React from "react";
 import { motion } from "framer-motion";
 const message = `Happyy Birthday to youu!! 🎂 
 
@@ -23,7 +22,7 @@ Bas hamesha aisi hi muskurati rahna! Accchii lagti hoo. Behad acchi lagti hoo!! 
 Will always celebrate 'you'!!
 '
 With dher sara pyaarrr!!
-- (Whatever you love to call me)`
+- (Whatever you love to call me)`;
 
 function Reveal({ children, delay = 0, className = "" }) {
   return (
@@ -42,19 +41,17 @@ function Reveal({ children, delay = 0, className = "" }) {
 const Message = () => {
   return (
     <section className="letter-section section-wrap" id="letter">
+      
+      <Reveal className="letter-card">
+        <div className="letter-top">
+          <span>Dear Cutuuuu,</span>
+        </div>
 
-        <Reveal className="letter-card">
-          <div className="letter-top">
-            <span>Dear Cutuuuu,</span>
-          </div>
-         
-          <p>{message}</p>
-          <p className="letter-sign">
-            Keep being your lovely, chaotic self.
-          </p>
-        </Reveal>
-      </section>
-  )
-}
+        <p>{message}</p>
+        <p className="letter-sign">Keep being your lovely, chaotic self.</p>
+      </Reveal>
+    </section>
+  );
+};
 
-export default Message
+export default Message;

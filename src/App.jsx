@@ -1,8 +1,9 @@
 import React from "react";
 import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { Music2, Pause, Play, ArrowRight } from "lucide-react";
+import { motion } from "framer-motion";
+import { Music2, Pause, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import "./fireworks.css"
 
 function Reveal({ children, delay = 0, className = "" }) {
   return (
@@ -105,7 +106,6 @@ export default function App() {
       }
     }
   };
-  const [confetti, setConfetti] = useState(false);
 
   useEffect(() => {
     if (unlocked) return;
@@ -139,6 +139,8 @@ export default function App() {
       </nav>
 
       <section className="hero section-wrap" id="top">
+        <div class="before"></div>
+    <div class="after"></div>
         <div className="hero-copy">
           <Reveal delay={0.1}>
             <h1>

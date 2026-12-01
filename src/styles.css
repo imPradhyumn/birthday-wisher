@@ -428,11 +428,11 @@ button {
 }
 .photo-card {
   border: 0;
+  width: fit-content;
   background: transparent;
   text-align: left;
   padding: 0;
   cursor: pointer;
-  width: 100%;
   transform: rotate(var(--tilt, 0deg));
 }
 .photo-0 {
