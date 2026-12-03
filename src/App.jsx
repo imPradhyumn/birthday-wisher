@@ -74,15 +74,15 @@ function Countdown() {
             </div>
           ))}
         </div>
-      
+
         {/* <input
           type="password"
           placeholder="Enter password to enter: "
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         /> */}
-        <Link  to={"/prank"}>
-          <button style={{marginTop:"1rem"}}>Next</button>
+        <Link to={"/prank"}>
+          <button style={{ marginTop: "1rem" }}>Next</button>
         </Link>
       </motion.div>
     </main>
@@ -98,11 +98,6 @@ export default function App() {
   const audioRef = useRef(null);
 
   const toggleMusic = async () => {
-    if (!audioRef.current) {
-      audioRef.current = new Audio("/music.mp3");
-      audioRef.current.loop = true;
-      audioRef.current.volume = 0.35;
-    }
     if (musicOn) {
       audioRef.current.pause();
       setMusicOn(false);
@@ -126,6 +121,18 @@ export default function App() {
     }, 1000);
     return () => clearInterval(timer);
   }, [unlocked]);
+
+  useEffect(() => {
+    audioRef.current = new Audio("/music.mp3");
+    audioRef.current.loop = true;
+    audioRef.current.volume = 1;
+    setTimeout(() => {
+      const btn = document.getElementsByClassName("music-toggle")[0];
+      if (btn && audioRef.current) {
+        btn.click();
+      }
+    }, 500);
+  }, []);
 
   if (!unlocked) return <Countdown />;
 
