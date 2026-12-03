@@ -53,7 +53,8 @@ const WishMaker = () => {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
           >
-            Now let the universe do its thing. Happy birthday to you Mannn. ♡
+            Ab Bhagwan sambhal lenge us wish ko. Happy birthday to you Mannn. ♡
+            Mere haath me hota to zruru poori krdeta...
           </motion.p>
         )}
       </Reveal>

@@ -5,11 +5,13 @@ import Gallery from "./Gallery";
 import { Cards } from "./Cards";
 import WishMaker from "./WishMaker";
 import Message from "./Message";
+import Prank from "./Prank";
 
 const AppRouter = () => {
   return (
     <Routes>
       <Route path="/" element={<App />} />
+      <Route path="/prank" element={<Prank />} />
       <Route path="/gallery" element={<Gallery />} />
       <Route path="/cards" element={<Cards />} />
       <Route path="/wish-maker" element={<WishMaker />} />

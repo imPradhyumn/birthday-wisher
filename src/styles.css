@@ -464,6 +464,7 @@ button {
  gap:0.3rem;
  align-items: center;
  cursor: pointer;
+ margin: 0 auto;
 }
 
 .photo-4 {

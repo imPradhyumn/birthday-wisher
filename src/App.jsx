@@ -74,17 +74,15 @@ function Countdown() {
             </div>
           ))}
         </div>
-        <span className="countdown-foot">
-          Bas us din early morning exam na ho aapka 😭
-        </span>
-        <input
+      
+        {/* <input
           type="password"
           placeholder="Enter password to enter: "
           value={password}
           onChange={(e) => setPassword(e.target.value)}
-        />
-        <Link to={"/gallery"}>
-          <button disabled={password !== "vaticancameos"}>Next</button>
+        /> */}
+        <Link  to={"/prank"}>
+          <button style={{marginTop:"1rem"}}>Next</button>
         </Link>
       </motion.div>
     </main>
